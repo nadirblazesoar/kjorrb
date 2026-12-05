@@ -1,0 +1,34 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+venv/
+data/*.db
+logs/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+reports/
+tearsheets/
+.vscode/
+.idea/
+*.log
+
+# Build artifacts
+*.egg-info/
+dist/
+build/
+
+# Coverage
+htmlcov/
+coverage.xml
+.coverage
+
+# Type checking
+.mypy_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Resume temp dir
+resume_temp/
+DEPLOYMENT.md
